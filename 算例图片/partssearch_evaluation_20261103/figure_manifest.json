@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-03",
+  "scope": "historical_experiment_report",
+  "figures": {
+    "01_full_validation.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "baselines_v1/single_seed42/history.json",
+        "mean_b8_amp_w2_check_seed42/history.json",
+        "baselines_v1/max_seed42/history.json",
+        "baselines_v1/attention_seed42/history.json",
+        "encoder_v1/e1_mean_seed42/history.json",
+        "encoder_v1/e1_high_mean_seed42/history.json",
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json",
+        "convnext_v1/pico_attention_lr1e5_seed42/history.json",
+        "fusion_v1/pico_beta1_seed42/redundancy/history.json",
+        "fusion_v1/pico_beta1_seed42/attention_redundancy/history.json"
+      ],
+      "sha256": "c111b78a39f3861fab6989308ace5abf2a861f032219ba4877b53e3b665f6286",
+      "bytes": 187754
+    },
+    "02_resnet_curves.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "baselines_v1/single_seed42/history.json",
+        "mean_b8_amp_w2_check_seed42/history.json",
+        "baselines_v1/max_seed42/history.json",
+        "baselines_v1/attention_seed42/history.json",
+        "encoder_v1/e1_mean_seed42/history.json",
+        "encoder_v1/e1_high_mean_seed42/history.json"
+      ],
+      "sha256": "bb5bad1dc2a33ff348d1e706817f900822d35b469de65de94f1d718e8ef2c3bf",
+      "bytes": 386330
+    },
+    "03_pico_curves.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json",
+        "convnext_v1/pico_attention_lr1e5_seed42/history.json",
+        "fusion_v1/pico_beta1_seed42/redundancy/history.json",
+        "fusion_v1/pico_beta1_seed42/attention_redundancy/history.json"
+      ],
+      "sha256": "a8402dce4b3c26675d52b8d1599a71cbb01d97eae6306dfbed281950437c084d",
+      "bytes": 287716
+    },
+    "04_pico_first_epoch.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "convnext_v1/pico_mean_seed42/history.json",
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json"
+      ],
+      "sha256": "4686b329f960da6fc6c9e93e3ee52e6b9f38a57235d269e0fa14aef5392fb411",
+      "bytes": 89701
+    },
+    "05_encoder_attribution.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "encoder_v1/diagnosis_e1_v2/analysis_summary.json",
+        "encoder_v1/e1_high_mean_seed42/history.json"
+      ],
+      "sha256": "5a8a46ce8736c60fa380e2af597adf03dbbc22065a23f41cb0f97a5631d3c7b7",
+      "bytes": 93330
+    },
+    "06_view_phase_heatmap.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "view_phases_v1/analysis_summary.json",
+        "encoder_v1/diagnosis_e1_v2/analysis_summary.json",
+        "convnext_v1/pico_view_relations_v1/summary.json"
+      ],
+      "sha256": "6bf85ed6b9169e2bd7f617f6f3be9a81272db01b2e665a29917308f4e0a62af7",
+      "bytes": 182778
+    },
+    "07_fusion_ablation.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json",
+        "convnext_v1/pico_attention_lr1e5_seed42/history.json",
+        "fusion_v1/pico_beta1_seed42/redundancy/history.json",
+        "fusion_v1/pico_beta1_seed42/attention_redundancy/history.json"
+      ],
+      "sha256": "c3e681d9fe5bb6939b9ab7b85a020bacb9992454868a1b67c7cd7ca5f1e346d1",
+      "bytes": 106562
+    },
+    "08_frozen_strength.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "fusion_v1/frozen_strength_v1/summary.json"
+      ],
+      "sha256": "7dcdbfc5e02a3c0b9b29e1fae186d45af34b73bfdbd74a1f2201198ad2031550",
+      "bytes": 146367
+    },
+    "09_performance_trials.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "performance_v1/summary.json",
+        "convnext_v1/performance_b4_amp_w2/summary.json",
+        "convnext_v1/performance_b4_amp_w2_w50_s200/summary.json"
+      ],
+      "sha256": "2962d1c8f2f6af721e6bca437a28f3dfeb641933b76b1ea28c0911b110b530fe",
+      "bytes": 111496
+    },
+    "10_recorded_stage_time.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "baselines_v1/single_seed42/history.json",
+        "mean_b8_amp_w2_check_seed42/history.json",
+        "baselines_v1/max_seed42/history.json",
+        "baselines_v1/attention_seed42/history.json",
+        "encoder_v1/e1_mean_seed42/history.json",
+        "encoder_v1/e1_high_mean_seed42/history.json",
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json",
+        "convnext_v1/pico_attention_lr1e5_seed42/history.json",
+        "fusion_v1/pico_beta1_seed42/redundancy/history.json",
+        "fusion_v1/pico_beta1_seed42/attention_redundancy/history.json"
+      ],
+      "sha256": "3a670f0c4aab399c241aa818d7d697e14bf4921a9745cd24224a69c16f12a1fc",
+      "bytes": 138122
+    },
+    "11_difficult_classes.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "diagnostics_v1/mean/metrics.json"
+      ],
+      "sha256": "f8622fc8b174ed84be43c8ef761562a37c28a4d75fb22d9d761171dbdf7ac19b",
+      "bytes": 166237
+    },
+    "14_mean_loss_curves.png": {
+      "kind": "recomputed_plot",
+      "sources": [
+        "mean_b8_amp_w2_check_seed42/history.json",
+        "convnext_v1/pico_mean_lr1e5_seed42/history.json"
+      ],
+      "sha256": "4a3876588db3edd32242e240b4efcb215dc76d169e0c91d136017510f5e9f091",
+      "bytes": 162867
+    },
+    "12_pico_relation_statistics.png": {
+      "kind": "original_experiment_image",
+      "sources": [
+        "convnext_v1/pico_view_relations_v1/relation_statistics.png"
+      ],
+      "sha256": "19c57f6ab6cc4399f1ffafa493342abea83c04a77704b890ecfd67849deb1e0b",
+      "bytes": 79599
+    },
+    "13_pico_attention_statistics.png": {
+      "kind": "original_experiment_image",
+      "sources": [
+        "convnext_v1/pico_attention_lr1e5_seed42/weight_diagnosis_v1/attention_statistics.png"
+      ],
+      "sha256": "ba2c64a7865ef3b12ffe305bcdeffcac22f0deedeebdf5c1086b290d31a2d8a8",
+      "bytes": 56626
+    },
+    "case_01_success_flange_nut.png": {
+      "kind": "original_experiment_image",
+      "sources": [
+        "diagnostics_v1/mean/query_01_topk.png"
+      ],
+      "sha256": "c1ba4166e8c123ef64d9a3d07ab86110cbc9cec79b3a38f6bff7cc20a14e27a9",
+      "bytes": 18723
+    },
+    "case_03_failure_valve.png": {
+      "kind": "original_experiment_image",
+      "sources": [
+        "diagnostics_v1/mean/query_03_topk.png"
+      ],
+      "sha256": "1969790145cc6cbb411ffc446673eb0ec61361fe62ae3015a0f6f9afa189eb19",
+      "bytes": 15642
+    },
+    "case_06_success_locknuts.png": {
+      "kind": "original_experiment_image",
+      "sources": [
+        "diagnostics_v1/mean/query_06_topk.png"
+      ],
+      "sha256": "f4522507b8c5c08ed6010675278c45cf8b1c4c6e10c43ca183860f63faf48ee6",
+      "bytes": 8453
+    },
+    "00_fused_data_examples.png": {
+      "kind": "existing_dataset_illustration",
+      "sources": [
+        "场景开发/算例图片/fused_source_examples.png"
+      ],
+      "source_sha256": "2b1ad9b56c34c96a2cfb7ef79800302ee379fb5cea6631f12136d0713a3256a4",
+      "sha256": "2b1ad9b56c34c96a2cfb7ef79800302ee379fb5cea6631f12136d0713a3256a4",
+      "bytes": 64381
+    }
+  }
+}
